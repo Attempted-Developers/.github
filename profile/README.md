@@ -1,5 +1,5 @@
 # Welcome to Attempted Developers
-A team of developers that try to develop. We attempt to make cool application supported by a various range of systems and devices.
+A team of developers that try to develop. We attempt to make cool applications supported by a various range of systems and devices.
 
 ## Products
 
